@@ -111,16 +111,3 @@ pip install mysql-connector-python pytest
 ```
 
 ---
-
-## 💬 Poznámky
-
-- Projekt **neobsahuje citlivé údaje**. Heslo si nastavuje každý uživatel lokálně.  
-- Funkce jsou oddělené (CRUD logika vs. rozhraní) pro snadnou testovatelnost.
-
----
-
-✅ **Projekt splňuje požadavky Engeto:**
-- oddělení logiky a uživatelského rozhraní  
-- použití MySQL databáze  
-- testovatelnost pomocí `pytest`  
-- kvalitní dokumentace (README.md)
